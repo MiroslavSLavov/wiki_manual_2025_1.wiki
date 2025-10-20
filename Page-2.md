@@ -27,3 +27,5 @@ To complete tis task follow the steps:
 # Image
 
 ![image](https://github.com/MiroslavSLavov/wiki_manual_2025_1/blob/main/depositphotos_12126423-stock-photo-funny-european-cat-asking-for.jpg)
+
+[Test.txt](https://github.com/MiroslavSLavov/wiki_manual_2025_1/blob/main/Test.txt)
