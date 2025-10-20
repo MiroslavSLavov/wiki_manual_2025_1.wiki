@@ -3,7 +3,7 @@
 
 1. [Tasks](#Tasks)
 1.1. [Create a table](#Create-a-table)
-1.2. [Create link and e-mail link](Create-link-and-e\-mail-link)
+1.2. [Create link and e-mail link](Create-link-and-e\\-mail-link)
 
 # Tasks
 ## Create a table
