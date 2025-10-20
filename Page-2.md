@@ -23,3 +23,6 @@ To complete tis task follow the steps:
 
 [Department CST](https://kst.tugab.bg)<br>
 [Test e-mail](mailto:test@test.com)
+
+# Image
+
