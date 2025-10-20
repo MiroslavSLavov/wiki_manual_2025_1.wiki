@@ -1,9 +1,9 @@
 # Header 1
 ## Table of contents
 
-1. [Tasks](#Tasks)<br>
-1.1. [Create a table](#Create-a-table)<br>
-1.2. [Create link and e-mail link](Create-link-and-e'-'mail-link)
+1. [Tasks](#tasks)<br>
+1.1. [Create a table](#create-a-table)<br>
+1.2. [Create link and e-mail link](#create-link-and-e-mail-link)
 2. [Image](#Image)
 
 # Tasks
