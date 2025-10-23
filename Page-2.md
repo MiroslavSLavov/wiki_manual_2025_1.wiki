@@ -34,6 +34,6 @@ To complete tis task follow the steps:
 # Youtube Video
 <div align="left">
     <a href="https://youtu.be/sJD-tAMk9N0">
-    <img src="https://i.ytimg.com/vi/sJD-tAMk9N0/maxresdefault.jpg" style="width:100%">
+    <img src="https://i.ytimg.com/vi/sJD-tAMk9N0/maxresdefault.jpg" style="width:70%">
     </a>
 </div>
