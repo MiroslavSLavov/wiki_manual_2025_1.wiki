@@ -32,8 +32,8 @@ To complete tis task follow the steps:
 [Test.txt](https://github.com/MiroslavSLavov/wiki_manual_2025_1/blob/main/Test.txt)
 
 # Youtube Video
-<div style="align-content: "right";>
+<div align="right">
     <a href="https://youtu.be/sJD-tAMk9N0">
-    <img src="https://i.ytimg.com/vi/sJD-tAMk9N0/maxresdefault.jpg" style="width-max: 10%;">
+    <img src="https://i.ytimg.com/vi/sJD-tAMk9N0/maxresdefault.jpg" style="width: 100%;">
     </a>
 </div>
