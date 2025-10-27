@@ -37,3 +37,11 @@ To complete tis task follow the steps:
     <img src="https://i.ytimg.com/vi/sJD-tAMk9N0/maxresdefault.jpg" style="width: 100%;">
     </a>
 </div>
+
+# Bold, Italic, Underline
+
+**This text is bold.**<br>
+*This text is italic.*<br>
+<ins>This text is underlined.</ins><br>
+<ins>***This text is bold, italic and underline.***</ins><br>
+This text consist of **bold**, *italic* and <ins>underline</ins>.<br>
